@@ -1,0 +1,160 @@
+Crie um site completo de e-commerce PROFISSIONAL, MODERNO, BONITO, BEM ROBUSTO e TOTALMENTE FUNCIONAL chamado “MARMOT CONFECÇÕES”.
+O site deve ter aparência de LOJA DE ROUPAS REAL, tradicional, confiável, bem estruturada e pronta para vender no mundo real.
+Quero um site BEM LONGO, com muitas seções, muitos produtos, bastante conteúdo na tela e visual chamativo, porém elegante e organizado.
+
+O objetivo é: quando o cliente entrar, ele sentir que está numa loja grande, confiável e bem montada.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎨 IDENTIDADE VISUAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Cores bem equilibradas e modernas: preto, branco, azul escuro, cinza e toques de verde
+• Estilo tradicional moderno (loja real, não futurista demais)
+• Visual limpo, organizado e vendedor
+• Tipografia moderna, legível e bem destacada
+• Ótima hierarquia visual
+• Visual que passe confiança, profissionalismo e seriedade
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧢 HEADER COMPLETO E BEM VISÍVEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Logo “Marmot Confecções”
+• Menu completo: Home | Produtos | Categorias | Promoções | Coleções | Sobre | Contato
+• Carrinho com contador dinâmico funcionando
+• Ícone de usuário (logado / deslogado)
+• Barra superior com promoções, cupons e frete grátis
+• Header fixo ao rolar a página
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔥 HERO PRINCIPAL (NÃO ESTÁTICO)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Banner animado ou slideshow automático
+• Imagens grandes de produtos
+• Textos chamativos:
+“Moda que veste seu estilo”
+“Coleção nova todos os meses”
+“Preço justo, qualidade alta”
+• Botão em destaque: VER PRODUTOS
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛍️ CATÁLOGO GRANDE DE PRODUTOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Muitos produtos aparecendo na tela
+• Layout organizado em grid
+• Cada produto deve ter:
+– Imagem
+– Nome
+– Preço
+– Preço promocional (quando tiver)
+– Avaliação em estrelas
+– Botão “Adicionar ao Carrinho”
+
+Categorias obrigatórias:
+• Camisetas
+• Calças
+• Moletons
+• Conjuntos
+• Acessórios
+
+Filtros:
+• Categoria
+• Faixa de preço
+• Avaliação
+
+Cards com:
+• Efeito hover
+• Zoom na imagem
+• Sombra
+• Animações leves
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧠 SEÇÕES IMPORTANTES NO SITE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Mais Vendidos
+• Novidades
+• Promoções da Semana
+• Destaques
+• Produtos em Oferta
+• Depoimentos de clientes
+• Informações sobre entrega, troca e garantia
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🛒 CARRINHO E CHECKOUT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Carrinho lateral ou em página separada
+• Soma automática
+• Alterar quantidades
+• Remover produtos
+• Aplicar cupom
+
+• Checkout em etapas:
+– Dados do cliente
+– Endereço
+– Pagamento
+– Confirmação
+
+• Tela final de pedido concluído
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+👤 SISTEMA DE USUÁRIO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Cadastro
+• Login
+• Sessão persistente
+• Área do cliente:
+– Meus pedidos
+– Meus dados
+– Endereços
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔐 PAINEL ADMIN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Senha do admin: 123456
+
+Funções:
+• Ver pedidos
+• Ver usuários
+• Cadastrar produtos
+• Editar produtos
+• Excluir produtos
+• Atualizar preços
+• Controlar estoque
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚙️ TECNOLOGIAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Pode ser feito em:
+• HTML + CSS + JavaScript
+OU
+• React
+
+Estrutura de pastas:
+• components
+• pages
+• assets
+• admin
+• services
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✨ VISUAL E FUNCIONAMENTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Site leve
+• Rápido
+• Responsivo
+• Animações suaves
+• Transições modernas
+• Visual profissional
+• Aparência de loja real
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💳 PREPARADO PARA PAGAMENTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Preparado para integração futura com:
+• Mercado Pago
+• Pix
+• Cartão
+• WhatsApp
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ OBJETIVO FINAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Criar um E-COMMERCE DE ROUPAS PROFISSIONAL, BONITO, BEM COMPLETO, CONFIÁVEL, MODERNO E PRONTO PARA VENDER DE VERDADE.
